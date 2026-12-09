@@ -284,6 +284,7 @@ typedef enum
     DAXA_IMPLICIT_FEATURE_FLAG_LINE_RASTERIZATION = 0x1 << 16,
     DAXA_IMPLICIT_FEATURE_FLAG_PRESENT_WAIT = 0x1 << 17,
     DAXA_IMPLICIT_FEATURE_FLAG_CALIBRATED_TIMESTAMPS = 0x1 << 18,
+    DAXA_IMPLICIT_FEATURE_FLAG_COOPERATIVE_VECTOR = 0x1 << 19,
 } daxa_DeviceImplicitFeatureFlagBits;
 
 typedef daxa_DeviceImplicitFeatureFlagBits daxa_ImplicitFeatureFlags;
@@ -553,7 +554,7 @@ typedef struct
 {
     daxa_NativeWindowInfo native_window_info;
     // Leave this span completely empty for daxa to select a surface format.
-    // For each preferred format, leave the color space empty for daxa to select a color space.
+    // For each preferred format, set color space to VK_COLOR_SPACE_MAX_ENUM_KHR for daxa to select it.
     daxa_SpanToConst(VkSurfaceFormatKHR) preferred_formats;
 } daxa_ChooseSwapchainSurfaceFormatInfo;
 

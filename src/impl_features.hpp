@@ -67,6 +67,7 @@ namespace daxa
             physical_device_present_wait_khr,
             physical_device_calibrated_timestamps_khr,
             physical_device_calibrated_timestamps_ext,
+            physical_device_cooperative_vector_nv,
             physical_device_push_descriptor_khr,
             physical_device_binary_import_nvx,
             physical_device_image_view_handle_nvx,
@@ -97,6 +98,7 @@ namespace daxa
             VK_KHR_PRESENT_WAIT_EXTENSION_NAME,
             VK_KHR_CALIBRATED_TIMESTAMPS_EXTENSION_NAME,
             VK_EXT_CALIBRATED_TIMESTAMPS_EXTENSION_NAME,
+            VK_NV_COOPERATIVE_VECTOR_EXTENSION_NAME,
             VK_KHR_PUSH_DESCRIPTOR_EXTENSION_NAME,
             VK_NVX_BINARY_IMPORT_EXTENSION_NAME,
             VK_NVX_IMAGE_VIEW_HANDLE_EXTENSION_NAME,
@@ -142,6 +144,7 @@ namespace daxa
         VkPhysicalDeviceShaderDemoteToHelperInvocationFeatures physical_device_shader_demote_to_helper_invocation_features = {};
         VkPhysicalDevicePresentIdFeaturesKHR physical_device_present_id_features_khr = {};
         VkPhysicalDevicePresentWaitFeaturesKHR physical_device_present_wait_features_khr = {};
+        VkPhysicalDeviceCooperativeVectorFeaturesNV physical_device_cooperative_vector_features_nv = {};
         VkPhysicalDeviceFeatures2 physical_device_features_2 = {};
         // NOTE: Must be VkBool32, the feature tables read every entry as a VkBool32.
         VkBool32 conservative_rasterization = {};
